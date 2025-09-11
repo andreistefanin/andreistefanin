@@ -2,7 +2,7 @@
 
 **`Estudante de Desenvolvimento`**
 
-Me chamo Andrei Stefanin, sou formado em Gestão da Produção Industrial e hoje estudo Análise em Desenvolvimento de sistemas, com intuito de resolver problemas.
+Me chamo Andrei Stefanin, sou formado em Gestão da Produção Industrial e hoje estudo Análise em Desenvolvimento de sistemas, com intuito de resolver problemas. Atualmente trabalho como Técnico de Suporte, voltado a sistema de gestão pública de saúde.
 
 <p align="center">
     <a href="https://www.linkedin.com/in/andrei-stefanin-valério-jau/">
