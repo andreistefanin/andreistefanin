@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👩🏻‍💻 Andrei Stefanin
 
-<!--
-**andreistefanin/andreistefanin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Estudante de Desenvolvimento`**
 
-Here are some ideas to get you started:
+Me chamo Andrei Stefanin, sou formado em Gestão da Produção Industrial e hoje estudo Análise em Desenvolvimento de sistemas, com intuito de resolver problemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+    <a href="https://www.linkedin.com/in/andrei-stefanin-valério-jau/">
+        <img 
+            alt="linkedin page" 
+            title="LinkedIn de Andrei Stefanin" 
+            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original-wordmark.svg"
+            height="150"
+        />
+    </a> 
+</p>
+
+### 🤖 Linguagens e Tecnologias
+
+
+
+### 📊 Estatísticas
+
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=andreistefanin&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+  />
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreistefanin&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  />
+
+</p>
