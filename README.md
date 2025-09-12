@@ -3,6 +3,7 @@
 ## 🚀 Sobre Mim
 
 **`Estudante de Desenvolvimento | Problem Solver`**
+
 Sou formado em **Gestão da Produção Industrial** e atualmente curso **Análise e Desenvolvimento de Sistemas**. Meu foco é resolver problemas através da tecnologia. Trabalho como **Técnico de Suporte** em sistemas de gestão pública de saúde.
 
 <div align="center">
